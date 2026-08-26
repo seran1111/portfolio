@@ -14,9 +14,9 @@ const expertiseData = [
   },
   {
     number: "02",
-    title: "Backend Development",
-    text: "Architecting secure REST APIs, enterprise authentication pipelines, and scalable database schemas across PostgreSQL and MongoDB.",
-    tag: "API & ARCHITECTURE",
+    title: "Data Scientist & Analytics",
+    text: "Analyzing complex datasets and building predictive models to drive data-informed decision-making.",
+    tag: "DATA & ANALYTICS",
     gradient: "from-[#1a0809] via-[#111111] to-[#090909]"
   },
   {
@@ -28,9 +28,9 @@ const expertiseData = [
   },
   {
     number: "04",
-    title: "Cloud & Deployment",
-    text: "Deploying resilient, containerized multi-tenant services using Docker, GitHub Actions CI/CD workflows, and optimized cloud hosting.",
-    tag: "DEVOPS & CLOUD",
+    title: "Sales & Accounts Executive",
+    text: "Managed sales, billing, accounts, cash, inventory, vendor transactions, reporting, and daily retail operations while maintaining accurate financial and stock records.",
+    tag: "SALES & ACCOUNTS",
     gradient: "from-[#1d090b] via-[#101010] to-[#080808]"
   }
 ];
@@ -115,7 +115,7 @@ const Expertise = () => {
             </h2>
           </div>
           <p className="text-white/60 text-xs md:text-sm font-light leading-relaxed max-w-xs">
-            Merging full-stack engineering, scalable microservices, and AI integrations into production-ready platforms.
+            Combining data analytics, business intelligence, and software development to transform complex data into actionable insights and practical digital solutions.
           </p>
         </div>
 

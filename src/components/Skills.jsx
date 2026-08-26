@@ -12,10 +12,10 @@ const skillCategories = [
     skills: ['React', 'JavaScript', 'Tailwind CSS', 'HTML5', 'CSS3'] 
   },
   { 
-    title: 'Backend & Databases', 
-    desc: 'Building secure REST APIs, authentication flows, server-side applications, and high-performance database architectures.', 
-    tag: 'ARCHITECTURE',
-    skills: ['Node.js', 'Express', 'PostgreSQL', 'MongoDB', 'DQL'] 
+    title: 'Data Scientist & Analytics', 
+    desc: 'Analyzing complex datasets and building predictive models to drive data-informed decision-making.', 
+    tag: 'DATA & ANALYTICS',
+    skills: ['Python', 'Pandas', 'NumPy', 'Matplotlib', 'Seaborn'] 
   },
   { 
     title: 'AI & Machine Learning', 
@@ -24,17 +24,12 @@ const skillCategories = [
     skills: ['NLP', 'Generative AI', 'Computer Vision', 'LLMs', 'AWS AI'] 
   },
   { 
-    title: 'Cloud & DevOps', 
-    desc: 'Deploying and scaling production-grade applications using Docker containers, GitHub Actions, and CI/CD pipelines.', 
-    tag: 'INFRASTRUCTURE',
-    skills: ['Docker', 'GitHub', 'CI/CD Pipelines', 'Render', 'Docker Hub'] 
+    title: 'Sales & Accounts Executive', 
+    desc: 'Managed sales, billing, accounts, cash, inventory, vendor transactions, reporting, and daily retail operations while maintaining accurate financial and stock records.', 
+    tag: 'SALES & ACCOUNTS',
+    skills: ['Sales Management', 'Accounts Management', 'Inventory Control', 'Vendor Relations', 'Financial Reporting'] 
   },
-  { 
-    title: 'Algorithmic Problem Solving', 
-    desc: 'Optimizing data structures and solving complex algorithmic challenges across competitive programming platforms.', 
-    tag: 'COMPETITIVE',
-    skills: ['Data Structures', 'Algorithms', 'LeetCode', 'CodeChef', 'GFG'] 
-  },
+  
   { 
     title: 'Tools & Ecosystem', 
     desc: 'Equipped with industry-grade instruments for version control, productivity extensions, and workflow management.', 

@@ -143,7 +143,7 @@ const About = () => {
               <ul className="space-y-3.5 text-sm text-white/80 font-light">
                 <li className="flex items-start gap-2.5">
                   <span className="text-red-500 font-bold">&#8250;</span>
-                  <span>Completed <strong className="text-white">Data Science and AI  </strong> online course on Intellipaat.</span>
+                  <span> I Completed <strong className="text-white">Data Science and AI  </strong> online course on Intellipaat.</span>
                 </li>
                 
                 <li className="flex items-start gap-2.5">

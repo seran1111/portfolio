@@ -1,5 +1,6 @@
 import React, { useRef, useState } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
+import emailjs from '@emailjs/browser';
 
 const Contact = () => {
   const ref = useRef(null);
@@ -31,19 +32,35 @@ const Contact = () => {
   };
 
   // Handle form submission logic
-  const handleSubmit = (e) => {
-    e.preventDefault();
+ const handleSubmit = (e) => {
+  e.preventDefault();
 
-    if (!formData.permission) {
-      alert("Please accept the contact permission checkbox.");
-      return;
-    }
+  if (!formData.permission) {
+    alert("Please accept the contact permission checkbox.");
+    return;
+  }
 
-    console.log("Form Data Submitted Successfully:", formData);
+  emailjs.send(
+    'service_9llzo6n',
+    'template_8pqlykj',
+    {
+      first_name: formData.firstName,
+      last_name: formData.lastName,
+      email: formData.email,
+      message: formData.message,
+      to_email: 'serans8811@gmail.com' // <-- your receiver mail
+    },
+    'RVJjKc3WDa1JjG3ny'
+  )
+  .then(() => {
     alert(`Thanks ${formData.firstName}! Message captured successfully.`);
-    
     setFormData({ firstName: '', lastName: '', email: '', message: '', permission: false });
-  };
+  })
+  .catch((error) => {
+    console.error("Email send failed:", error);
+    alert("Something went wrong, please try again.");
+  });
+};
 
   return (
     <section ref={ref} id="contact" className="bg-[#0b0b0b] w-full min-h-screen relative overflow-hidden flex items-end pt-32 pb-0 border-t border-white/10 select-none">
@@ -82,7 +99,7 @@ const Contact = () => {
               <span>EPISODE 04 // GET IN TOUCH</span>
             </div>
             <span className="text-xs font-mono text-white/40 tracking-wider hidden md:block">
-              // LET'S BUILD SOMETHING CINEMATIC
+              // LET'S BUILD SOMETHING MEANINGFUL
             </span>
           </div>
 

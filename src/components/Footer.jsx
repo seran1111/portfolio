@@ -12,7 +12,7 @@ const Footer = () => {
               SERAN<span className="w-1.5 h-1.5 rounded-full bg-white inline-block"></span>
             </div>
             <p className="text-xs font-mono text-white/50 tracking-widest uppercase">
-              // NETFLIX DEVELOPER SERIES &bull; SEASON 2026
+              // DATA SCIENCE &bull; 
             </p>
           </div>
 
@@ -40,7 +40,7 @@ const Footer = () => {
               GitHub //
             </a>
             <a 
-              href="www.linkedin.com/in/seran-s-0377a13b8" 
+              href="https://www.linkedin.com/in/seran-s-0377a13b8" 
               target="_blank" 
               rel="noopener noreferrer"
               className="hover:text-red-500 transition-colors uppercase tracking-wider"
